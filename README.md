@@ -46,6 +46,7 @@ Tools that can aid in the development, operation, and troubleshooting processes 
 - [ROSA](https://github.com/nasa-jpl/rosa) - Interact with ROS1- and ROS2-based robotics systems using natural language queries.
 - [ROScribe](https://github.com/RoboCoachTechnologies/ROScribe) - Create ROS packages using LLMs.
 - [explainable_ROS](https://github.com/Dsobh/explainable_ROS) - Generate explanations for the actions performed by an autonomous robot.
+- [unitree-embodied-brain-v1](https://github.com/guma-robots/unitree-embodied-brain-v1) - Zero-dependency typed robot skill registry, JSON Schema tool exporter, safety-gated executor (read-only mode + unconditional E-stop), and offline supervisor for humanoid robots.
 
 # Demo Projects
 
