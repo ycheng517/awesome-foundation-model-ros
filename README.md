@@ -47,6 +47,7 @@ Tools that can aid in the development, operation, and troubleshooting processes 
 - [ROScribe](https://github.com/RoboCoachTechnologies/ROScribe) - Create ROS packages using LLMs.
 - [explainable_ROS](https://github.com/Dsobh/explainable_ROS) - Generate explanations for the actions performed by an autonomous robot.
 - [unitree-embodied-brain-v1](https://github.com/guma-robots/unitree-embodied-brain-v1) - Zero-dependency typed robot skill registry, JSON Schema tool exporter, safety-gated executor (read-only mode + unconditional E-stop), and offline supervisor for humanoid robots.
+- [qnsai-constraint-bench](https://github.com/ofraMesseJ/qnsai-constraint-bench) - Zero-dependency Rust neuro-symbolic safety envelope verifier (288.9 ns/op) and QUBO optimizer with C-ABI FFI for ROS 2 robotics.
 
 # Demo Projects
 
